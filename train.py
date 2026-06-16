@@ -1,8 +1,6 @@
 import pandas as pd 
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.svm import SVC
-from sklearn.preprocessing import StandardScaler 
 from sklearn.metrics import (accuracy_score)
 from xgboost import XGBClassifier
 
@@ -12,7 +10,7 @@ import joblib
 df = pd.read_csv('combined.csv')
 
 # Required Features/Columns For train/test
-features = ["home_form", "away_form", "home_goal_last5", "away_goal_last5", "home_win_rate", "away_win_rate", "Home_GD", "Away_GD"]
+features = ["AvgH", "AvgD", "AvgA", "home_form", "away_form", "home_goal_last5", "away_goal_last5", "home_conceded_last5", "away_conceded_last5", "home_win_rate", "away_win_rate", "Home_GD_last5", "Away_GD_last5", "home_h2h_wins", "away_h2h_wins", "h2h_draws"]
 
 # 80% For Training
 train = int(len(df) * 0.8)

@@ -1,6 +1,7 @@
 .venv/
 ML_tree.png
 MyWork.txt
+PREDICT.gif
 
 __pycache__/
 *.pyc
